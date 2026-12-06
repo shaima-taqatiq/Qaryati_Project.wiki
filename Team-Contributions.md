@@ -1,27 +1,14 @@
 ﻿# Team Contributions
 
-## Project Team
+Qaryati is a collaborative project developed by the following four team members:
 
-Qaryati is a collaborative academic software engineering project developed as part of the Advanced Software Engineering course, Fall 2026.
+| Team Member | GitHub |
+|---|---|
+| Shaima Taqatiq | [shaima-taqatiq](https://github.com/shaima-taqatiq) |
+| Ahmad Abu Ghdaib | [ahmadgh457](https://github.com/ahmadgh457) |
+| Mohannad Hamad (مهند عبد الرؤوف حمد) | [mohannadhamad0004](https://github.com/mohannadhamad0004) |
+| Diala Bakeer | [dialabakeer](https://github.com/dialabakeer) |
 
-## Team Members
+All four members contributed to the development of the Qaryati Palestinian Villages Knowledge Platform.
 
-The team member names and their individual responsibilities will be added after the final contribution list is confirmed.
-
-## Contribution Areas
-
-The project includes work across the following areas:
-
-- Backend architecture and implementation
-- Database design and integration
-- Authentication and authorization
-- API development and documentation
-- Data verification and audit functionality
-- Frontend implementation and integration
-- Automated testing and validation
-- Docker and development environment setup
-- Technical documentation
-
-## Acknowledgment
-
-This documentation describes the project as a collaborative team effort. Individual contributions will be listed here based on the team's confirmed task distribution.
+For detailed individual contributions, refer to the project's Git commit history and contribution records.
